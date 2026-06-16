@@ -1,0 +1,3 @@
+Foydalanuvchining shaxsiy profil sahifasi uchun vizual tuzilma ishlab chiqildi.
+Sahifada foydalanuvchi ismi, familiyasi, elektron pochtasi va profil rasmi ko'rsatiladi.
+Foydalanuvchiga o'z paroli va shaxsiy ma'lumotlarini tahrirlash imkoniyati berildi.
